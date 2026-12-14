@@ -1,7 +1,7 @@
-MEU'S LITTLE UNIVERSE — 14.12.2026
+MEU'S LITTLE UNIVERSE — VERSION FINAL
 
-Web estática, sin Supabase, sin cuentas ni dependencias. Para probar, abre index.html en Chrome. Para publicar, descomprime el ZIP, sube TODOS los archivos de la carpeta a un repositorio nuevo de GitHub, importa en Vercel y selecciona Framework Preset: Other, sin comando de compilación y sin directorio de salida personalizado. No necesitas variables de entorno.
+Los seis MP3 aportados por la usuaria están en assets/music. Publicar únicamente si tienes autorización para compartirlos. Promise comienza al pulsar Entra, Meu. El reproductor sigue activo durante los capítulos y pasa a la siguiente canción al terminar. Si el navegador impide la reproducción, utiliza el botón Música.
 
-content.js contiene las dedicatorias, recuerdos, recomendaciones, cartas y canciones. Los IDs de YouTube se pueden modificar; si un ID está vacío se ofrece búsqueda externa. La reproducción depende de permisos de YouTube y del navegador. No se incluyen archivos de audio protegidos. El sitio no usa fotografías reales. El archivo original del TIF no se publica; se incluye un guiño interactivo. El progreso se guarda en el navegador local, no entre dispositivos. Noindex no es una contraseña: cualquier persona con el enlace puede acceder; para privacidad real, protege el despliegue antes de compartirlo.
+PUBLICACIÓN: descomprime el ZIP. Copia todos los archivos y assets al repositorio nuevo de GitHub Desktop. Commit to main y Publish repository (privado). En Vercel importa el repositorio, Framework Preset: Other, Root Directory: ./, sin comando de compilación ni directorio de salida personalizado. Deploy. No requiere Supabase, variables ni dependencias.
 
-Los 85 recursos originales están optimizados a WebP y numerados; assets-map.txt identifica cada archivo. No todos aparecen en la interfaz, pero están disponibles para cambios futuros.
+Prueba desde un celular antes de compartir. Noindex no impide el acceso: quien tenga el enlace puede ver la página y descargar los recursos. Mantén el enlace reservado o configura protección de acceso si necesitas privacidad real. El progreso se guarda localmente en cada navegador.
